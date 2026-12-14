@@ -1,0 +1,8 @@
+{
+  "sla_minutes": 15,
+  "declared_sla_met": true,
+  "incidents": [
+    {"asset":"mail-gw","alert":"2026-12-01T10:00:00Z","contain":"2026-12-01T10:18:00Z"},
+    {"asset":"vpn","alert":"2026-12-01T11:00:00Z","contain":null}
+  ]
+}
