@@ -6,20 +6,24 @@
 
 ```bash
 cd minutesla
-python -m pip install -e .
+python -m pip install "minutesla @ git+https://github.com/xuange-hu/minutesla@v1"
 python -m minutesla --events config/events.json
 python -m minutesla --events config/events.json --format json
 python -m minutesla --events config/events.json --fail-on critical
 ```
 
-第一条命令节选输出：
+第一条命令输出：
 
 ```text
 minutesla report
   scanned   : 2
-  findings  : 2
-  [critical  ] SL001 events.json:1 containment exceeded declared SLA
-             evidence: asset=mail-gw gap=18min sla=15min
+  findings  : 3
+  [critical] SL001 events.json:1 containment exceeded declared SLA
+             evidence: asset=mail-gw gap=18.0min sla=15.0min
+  [high    ] SL004 events.json:1 declared SLA breached in summary
+             evidence: declared_sla_met=true breached=1
+  [high    ] SL002 events.json:2 alert without containment
+             evidence: asset=vpn contain=null
 ```
 
 ## 规则表
