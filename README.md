@@ -1,5 +1,8 @@
 # minutesla
 
+
+[![ci](https://github.com/xuange-hu/minutesla/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xuange-hu/minutesla/actions/workflows/ci.yml) [![v1](https://img.shields.io/badge/tag-v1-blue)](https://github.com/xuange-hu/minutesla/releases/tag/v1)
+
 **告警 18 分钟后才遏制,而声明的 SLA 是 15 分钟。minutesla 把「告警到遏制」的分钟数算出来,让分钟级响应承诺可被复核。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
